@@ -41,6 +41,11 @@ li .d{font-family:"Oswald",sans-serif;font-weight:300;color:#777;font-size:.85re
 .links a{font-family:"Oswald",sans-serif;font-weight:300;letter-spacing:.25em;text-transform:uppercase;font-size:.8rem;color:#fff;text-decoration:none;border:1px solid #444;padding:.8rem 1.2rem}
 .links a:hover{border-color:#fff}
 .soon{color:#666;pointer-events:none}
+.willkommen{display:flex;flex-direction:column;align-items:center;gap:.6rem;max-width:44rem;margin-bottom:1.5rem}
+.willkommen .gruss{font-weight:400;font-size:clamp(3.4rem,13vw,10rem);line-height:1;margin:0;color:#fff}
+.willkommen .neu{font-family:"Oswald",sans-serif;font-weight:300;letter-spacing:.2em;text-transform:uppercase;font-size:clamp(.9rem,2.4vw,1.25rem);color:#fff;margin:0}
+.willkommen .hinweis{font-size:1.1rem;color:#bbb;margin:.8rem 0 0}
+.willkommen .hinweis a{color:#fff}
 footer{text-align:center;padding:4rem 1.5rem 3rem;border-top:1px solid #222}
 
 .why-btn{position:fixed;right:22px;bottom:22px;z-index:20;background:#fff;color:#000;border:0;border-radius:22px 22px 4px 22px;padding:12px 18px;font-family:'Oswald',sans-serif;font-size:14px;letter-spacing:.12em;text-transform:uppercase;cursor:pointer;box-shadow:0 6px 24px rgba(255,255,255,.12);animation:wiggle 6s ease-in-out 2s infinite}
@@ -76,6 +81,11 @@ footer{text-align:center;padding:4rem 1.5rem 3rem;border-top:1px solid #222}
 </head>
 <body>
 <header>
+  <div class="willkommen">
+    <p class="gruss">Willkommen!</p>
+    <p class="neu">auf der brandneuen Website von theaterpodcast.ch</p>
+    <p class="hinweis">Hier seht ihr immer die neuesten Folgen. Und natürlich auch auf <a href="https://open.spotify.com/show/3Q8hzeTfocaIE9uEmlnJqp" target="_blank" rel="noopener">Spotify</a>, <a href="https://podcasts.apple.com/ch/podcast/was-f%C3%BCr-ein-theater-der-theaterpodcast-%C3%BCber-theater/id6835822440" target="_blank" rel="noopener">Apple Podcasts</a>, <a href="https://www.youtube.com/playlist?list=PLIrSxZ_-Kmog" target="_blank" rel="noopener">YouTube</a>, <a href="https://www.instagram.com/theaterpodcast.ch/" target="_blank" rel="noopener">Instagram</a> und <a href="https://www.facebook.com/profile.php?id=61596913227492" target="_blank" rel="noopener">Facebook</a>.</p>
+  </div>
   <h1>Was für ein Theater</h1>
   <div class="caps">Der Podcast über Theater und vieles mehr</div>
   <div class="caps scroll">↓</div>
@@ -169,7 +179,7 @@ footer{text-align:center;padding:4rem 1.5rem 3rem;border-top:1px solid #222}
   <h2>Hören</h2>
   <div class="links">
     <a href="https://open.spotify.com/show/3Q8hzeTfocaIE9uEmlnJqp" target="_blank" rel="noopener">Spotify</a>
-    <a class="soon" href="#">Apple Podcasts · bald</a>
+    <a href="https://podcasts.apple.com/ch/podcast/was-f%C3%BCr-ein-theater-der-theaterpodcast-%C3%BCber-theater/id6835822440" target="_blank" rel="noopener">Apple Podcasts</a>
     <a href="https://www.youtube.com/playlist?list=PLIrSxZ_-Kmog" target="_blank" rel="noopener">YouTube</a>
     <a class="soon" href="#">Amazon Music · bald</a>
   </div>

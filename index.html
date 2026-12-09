@@ -77,6 +77,22 @@ footer{text-align:center;padding:4rem 1.5rem 3rem;border-top:1px solid #222}
 .ep.aktiv .t{color:#fff}.ep.aktiv .play{color:#fff}
 .liste .sub{margin:0 0 1.1rem 3.5rem;font-size:.95rem}
 .liste .alt{font-size:.8rem;color:#777;white-space:nowrap}.liste .alt a{color:#999}
+
+/* Auszüge: kurze Clips zum Anwählen */
+.ausz{display:flex;flex-direction:column;align-items:center}
+.ausz .buehne{position:relative;width:100%;max-width:340px;aspect-ratio:9/16;background:#0a0a0a;border:1px solid #222;border-radius:4px;overflow:hidden}
+.ausz .buehne video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border:0}
+.ausz .ton{position:absolute;right:12px;top:12px;background:rgba(0,0,0,.6);color:#fff;border:1px solid #fff;border-radius:22px;padding:8px 14px;font-family:"Oswald",sans-serif;font-weight:300;letter-spacing:.2em;text-transform:uppercase;font-size:.75rem;cursor:pointer}
+.ausz .jetzt{text-align:center;max-width:340px}
+.ausz .ganz{all:unset;cursor:pointer;font-family:"Oswald",sans-serif;font-weight:300;letter-spacing:.25em;text-transform:uppercase;font-size:.75rem;color:#fff;border:1px solid #444;padding:.7rem 1.1rem;margin-top:1rem}
+.ausz .ganz:hover{border-color:#fff}
+.clips{display:flex;gap:.8rem;overflow-x:auto;width:100%;padding:1.6rem 0 .6rem;scroll-snap-type:x mandatory}
+.clip{all:unset;box-sizing:border-box;flex:none;width:104px;cursor:pointer;scroll-snap-align:start}
+.clip img{width:104px;height:185px;object-fit:cover;display:block;border:1px solid #222;border-radius:4px;filter:grayscale(1) brightness(.6);transition:filter .3s}
+.clip:hover img,.clip.aktiv img{filter:none;border-color:#fff}
+.clip .ct{display:block;font-size:.85rem;line-height:1.3;color:#bbb;margin-top:.5rem}
+.clip.aktiv .ct{color:#fff}
+.clip .cw{display:block;font-family:"Oswald",sans-serif;font-weight:300;letter-spacing:.15em;text-transform:uppercase;font-size:.65rem;color:#777;margin-top:.3rem}
 </style>
 </head>
 <body>
@@ -101,6 +117,28 @@ footer{text-align:center;padding:4rem 1.5rem 3rem;border-top:1px solid #222}
   <p>«Was für ein Theater» ist doppeldeutig gemeint: Was für ein Theater wird da angerichtet? Und was für ein Theater braucht es, um die gesellschaftlichen Zustände zu verbessern?</p>
   <p>Es geht ums Theater, aber auch um die Theatralisierung der Politik und die Politisierung des Theaters. Alles, was mit Präsenz, Showcase, Präsentation, Showing und Repräsentanz zu tun hat, lässt sich aufs Theater zurückführen. Darum kann hier alles zur Sprache kommen, angeschaut mit der Lupe und der Brille des Theaters.</p>
   <p>Host: Sama Schwarz, mit wechselnden Gästen. Neben neuen Gesprächen erscheinen auch frühere Aufnahmen als Folgen der Reihe.</p>
+</section>
+
+<section id="auszuege">
+  <h2>Auszüge</h2>
+  <p>Hier seht ihr immer kurze Auszüge aus der neuesten Folge. Jeder kleine Schnipsel ist ein Gedankenanstoss. Weiter unten findet ihr die ganzen Folgen.</p>
+  <div class="ausz">
+    <div class="buehne">
+      <video id="clipv" src="auszug_06.mp4" poster="auszug_06.jpg" muted loop playsinline preload="metadata"></video>
+      <button class="ton" id="clipton" type="button">Ton an</button>
+    </div>
+    <p class="jetzt"><span id="clipt">Brecht wird frei</span> · <span id="clipw" style="color:#777">Sama Schwarz</span><br><span style="color:#777;font-size:.9rem">aus Folge 10, Winterstarre 1</span></p>
+    <button class="ganz" id="clipganz" type="button">Ganze Folge hören</button>
+    <div class="clips">
+      <button class="clip aktiv" type="button" data-src="auszug_06.mp4" data-poster="auszug_06.jpg" data-t="Brecht wird frei" data-w="Sama Schwarz"><img src="auszug_06.jpg" alt="" loading="lazy"><span class="ct">Brecht wird frei</span><span class="cw">Sama Schwarz</span></button>
+      <button class="clip" type="button" data-src="auszug_01.mp4" data-poster="auszug_01.jpg" data-t="Lust am Zuschauen" data-w="Regula Stämpfli"><img src="auszug_01.jpg" alt="" loading="lazy"><span class="ct">Lust am Zuschauen</span><span class="cw">Regula Stämpfli</span></button>
+      <button class="clip" type="button" data-src="auszug_02.mp4" data-poster="auszug_02.jpg" data-t="Service public" data-w="Regula Stämpfli"><img src="auszug_02.jpg" alt="" loading="lazy"><span class="ct">Service public</span><span class="cw">Regula Stämpfli</span></button>
+      <button class="clip" type="button" data-src="auszug_03.mp4" data-poster="auszug_03.jpg" data-t="Biennale und Afghanistan" data-w="Regula Stämpfli"><img src="auszug_03.jpg" alt="" loading="lazy"><span class="ct">Biennale und Afghanistan</span><span class="cw">Regula Stämpfli</span></button>
+      <button class="clip" type="button" data-src="auszug_04.mp4" data-poster="auszug_04.jpg" data-t="Walser und der Theaterbrand" data-w="Sama Schwarz"><img src="auszug_04.jpg" alt="" loading="lazy"><span class="ct">Walser und der Theaterbrand</span><span class="cw">Sama Schwarz</span></button>
+      <button class="clip" type="button" data-src="auszug_05.mp4" data-poster="auszug_05.jpg" data-t="Brechts «Kleines Organon»" data-w="Sama Schwarz"><img src="auszug_05.jpg" alt="" loading="lazy"><span class="ct">Brechts «Kleines Organon»</span><span class="cw">Sama Schwarz</span></button>
+      <button class="clip" type="button" data-src="auszug_07.mp4" data-poster="auszug_07.jpg" data-t="Wertverlust" data-w="Sama Schwarz"><img src="auszug_07.jpg" alt="" loading="lazy"><span class="ct">Wertverlust</span><span class="cw">Sama Schwarz</span></button>
+    </div>
+  </div>
 </section>
 
 <section id="folgen">
@@ -170,7 +208,7 @@ footer{text-align:center;padding:4rem 1.5rem 3rem;border-top:1px solid #222}
       <button class="ep" type="button" data-yt="TIXPYBT3K7w" data-nr="01" data-t="Sommerloch: alle neun Folgen">
         <img class="por" src="gast_staempfli.jpg" alt="" loading="lazy"><span class="nr">01</span><span class="t">Sommerloch: alle neun Folgen</span><span class="d">1:37:15</span><span class="play" aria-hidden="true">▶</span>
       </button>
-      <p class="sub">Regula Stämpfli und Sama Schwarz über das Zurich Film Festival: Compliance, Good Governance, Sponsoren, Glamour und Filz. <span class="alt"><a href="https://open.spotify.com/episode/0yz2vXvf2hH2MZnMQgGGkM" target="_blank" rel="noopener">Spotify</a> · <a href="https://www.youtube.com/watch?v=TIXPYBT3K7w&amp;list=PLIrSxZ_-Kmog" target="_blank" rel="noopener">YouTube</a></span></p>
+      <p class="sub">Regula Stämpfli und Sama Schwarz über das Zurich Film Festival: Compliance, Good Governance, Sponsoren, Glamour und Filz. <br><br><b>Nachtrag Dezember 2026:</b> Rückläufige Sponsoringerträge, Greta Thunberg, «Naza», Gaza: Ein Skandal jagte den andern. Die Belohnung: Die Subventionen sollen verdoppelt werden. Der Zürcher Stadtrat beantragt, die städtischen Beiträge an das Zurich Film Festival von 512 000 Franken auf 962 500 Franken im Jahr 2027 und auf 1,165 Millionen Franken in den Jahren 2028 bis 2030 zu erhöhen. Ist der Stadtrat wahnsinnig geworden? Hier die Hintergründe zu diesem Festival. In diesen ganz kurzen Auszügen steckt die ganze Korruption unserer Zeit. Als wir die Folge aufnahmen, wussten wir von dieser Erhöhung noch nichts. Sollten wir sogar dazu beigetragen haben, hätte dieser Podcast versagt. <span class="alt"><a href="https://open.spotify.com/episode/0yz2vXvf2hH2MZnMQgGGkM" target="_blank" rel="noopener">Spotify</a> · <a href="https://www.youtube.com/watch?v=TIXPYBT3K7w&amp;list=PLIrSxZ_-Kmog" target="_blank" rel="noopener">YouTube</a></span></p>
     </li>
   </ol>
 </section>
@@ -203,7 +241,7 @@ footer{text-align:center;padding:4rem 1.5rem 3rem;border-top:1px solid #222}
     <button class="why-x" aria-label="Schliessen" onclick="document.getElementById('why').classList.remove('open')">×</button>
     <h3>Warum dieser Podcast</h3>
     <p>Am Anfang stand eine Rede. 2022 erklärte ZFF-Direktor Christian Jungen die Vorführung eines Winnetou-Films zum Statement gegen eine angebliche woke Kultur, die alles zerstören wolle. Vier Jahre später stand Greta Thunberg auf dem Green Carpet des ZFF. So schnell dreht der Wind. Der Geschichte dieses sehr theatralen Festivals widmet sich die ganze <a href="#f01" onclick="document.getElementById('why').classList.remove('open')">erste Folge</a>: ein besonderes Bijou, entstanden im Sommerloch, und sehr unterhaltsam.</p>
-    <p>Für uns war Jungens Rede der Startschuss zu einer Kampagne gegen die damalige Leitung des Schauspielhauses Zürich. Was folgte: Infrastruktur wurde abgebaut, eine ganze Digitalbühne aufgegeben statt weitergeführt, viele Menschen verloren ihre Stelle, und mit viel Geld wurde eine Interimsspielzeit eingerichtet. Zweimal wurden völlig neue Logos bestellt, ein durchdachtes Marketing fehlt bis heute.</p>
+    <p>Für uns war Jungens Rede der Startschuss zu einer Kampagne gegen die damalige Leitung des Schauspielhauses Zürich. Was folgte: Infrastruktur wurde abgebaut, eine ganze Digitalbuehne aufgegeben statt weitergeführt, viele Menschen verloren ihre Stelle, und mit viel Geld wurde eine Interimsspielzeit eingerichtet. Zweimal wurden völlig neue Logos bestellt, ein durchdachtes Marketing fehlt bis heute.</p>
     <p>Das Schauspielhaus Zürich ist und bleibt eine Dauerruine, eine mit extrem viel Geld ausgestattete Luxusruine. Anders als das Berliner Ensemble ist es ein geschichtsloser Durchlauferhitzer, der Menschen und Material verbraucht. Und ein Durchlauferhitzer heizt: Es geht ums Verbrennen, um nicht nachhaltiges Handeln, um Brände. In den kommenden Folgen geht es auch um einen Theaterbrand: Robert Walsers Text «Der Theaterbrand» wird am 1. Januar 2027 frei. Anfang Januar erscheint dazu eine Spezialausgabe des Podcasts.</p>
     <p>Maison du Futur war eine der wenigen Institutionen, die der damaligen Intendanz den Rücken gestärkt haben. Sonst herrschte in der Stadt grosse Stille.</p>
     <p>Das ist längst vergessen, kaum jemand erinnert sich daran. Zürich ist eine geschichtslose Stadt, sie besteht aus permanenter Gegenwart. Dieser Podcast arbeitet dagegen an. Wir besuchen aktuelle Theaterstücke, schauen aber immer wieder zurück, arbeiten Dinge auf und ziehen Verbindungen.</p>
@@ -222,6 +260,21 @@ footer{text-align:center;padding:4rem 1.5rem 3rem;border-top:1px solid #222}
     jnr.textContent=b.dataset.nr;jt.innerHTML=b.querySelector('.t').innerHTML;lade(b.dataset.yt,true);
     document.getElementById('folgen').scrollIntoView({behavior:'smooth'});
   });});
+})();
+</script>
+<script>
+(function(){
+  var v=document.getElementById('clipv'),ton=document.getElementById('clipton'),ct=document.getElementById('clipt'),cw=document.getElementById('clipw');
+  function tonText(){ton.textContent=v.muted?'Ton an':'Ton aus';}
+  ton.addEventListener('click',function(){v.muted=!v.muted;if(v.paused)v.play();tonText();});
+  v.addEventListener('click',function(){if(v.paused)v.play();else v.pause();});
+  document.querySelectorAll('.clip').forEach(function(b){b.addEventListener('click',function(){
+    document.querySelectorAll('.clip.aktiv').forEach(function(x){x.classList.remove('aktiv')});b.classList.add('aktiv');
+    v.poster=b.dataset.poster;v.src=b.dataset.src;v.muted=false;tonText();v.play();
+    ct.textContent=b.dataset.t;cw.textContent=b.dataset.w;
+  });});
+  if('IntersectionObserver' in window){new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting){if(v.muted)v.play().catch(function(){});}else v.pause();});},{threshold:.5}).observe(v);}
+  document.getElementById('clipganz').addEventListener('click',function(){v.pause();var b=document.querySelector('.ep[data-nr="10"]');if(b)b.click();});
 })();
 </script>
 </body>

@@ -125,7 +125,7 @@ footer{text-align:center;padding:4rem 1.5rem 3rem;border-top:1px solid #222}
   <p>Hier seht ihr immer kurze Auszüge aus der neuesten Folge. Jeder kleine Schnipsel ist ein Gedankenanstoss. Weiter unten findet ihr die ganzen Folgen.</p>
   <div class="ausz">
     <div class="buehne">
-      <video id="clipv" src="auszug_11a.mp4" poster="auszug_11a.jpg" muted loop playsinline preload="metadata"></video>
+      <video id="clipv" src="auszug_11a.mp4" poster="auszug_11a.jpg" muted loop playsinline controls preload="metadata"></video>
       <button class="ton" id="clipton" type="button">Ton an</button>
     </div>
     <p class="jetzt"><span id="clipt">Wenn etwas verschwindet</span> · <span id="clipw" style="color:#777">Wolfgang M. Schmitt</span><br><span id="clipf" style="color:#777;font-size:.9rem">aus Folge 11, Alpha, Boomer, XYZ: Das Warenhaus im Film</span></p>
@@ -272,7 +272,7 @@ footer{text-align:center;padding:4rem 1.5rem 3rem;border-top:1px solid #222}
   var v=document.getElementById('clipv'),ton=document.getElementById('clipton'),ct=document.getElementById('clipt'),cw=document.getElementById('clipw');
   function tonText(){ton.textContent=v.muted?'Ton an':'Ton aus';}
   ton.addEventListener('click',function(){v.muted=!v.muted;if(v.paused)v.play();tonText();});
-  v.addEventListener('click',function(){if(v.paused)v.play();else v.pause();});
+  v.addEventListener('volumechange',tonText);
   document.querySelectorAll('.clip').forEach(function(b){b.addEventListener('click',function(){
     document.querySelectorAll('.clip.aktiv').forEach(function(x){x.classList.remove('aktiv')});b.classList.add('aktiv');
     v.poster=b.dataset.poster;v.src=b.dataset.src;v.muted=false;tonText();v.play();

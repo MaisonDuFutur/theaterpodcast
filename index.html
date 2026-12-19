@@ -94,6 +94,7 @@ footer{text-align:center;padding:4rem 1.5rem 3rem;border-top:1px solid #222}
 .clip .ct,.clipm .ct{display:block;font-size:.85rem;line-height:1.3;color:#bbb;margin-top:.5rem}
 .clip.aktiv .ct,.clipm.aktiv .ct{color:#fff}
 .clip .cw,.clipm .cw{display:block;font-family:"Oswald",sans-serif;font-weight:300;letter-spacing:.15em;text-transform:uppercase;font-size:.65rem;color:#777;margin-top:.3rem}
+.zufolgen{text-align:center;margin:2.2rem auto;font-family:"Oswald",sans-serif;letter-spacing:.12em;text-transform:uppercase}.zufolgen a{color:#fff;display:inline-block;padding:.8rem 1.6rem;border:2px solid currentColor;border-radius:999px;text-decoration:none;font-size:1rem}
 </style>
 </head>
 <body>
@@ -106,6 +107,7 @@ footer{text-align:center;padding:4rem 1.5rem 3rem;border-top:1px solid #222}
   <h1>theaterpodcast.ch</h1>
   <div class="caps">Der Schweizer Theaterpodcast</div>
   <div class="caps scroll">↓</div>
+  <p class="zufolgen"><a href="#folgen">Zu den ganzen Folgen ↓</a></p>
 </header>
 
 <section>
@@ -120,13 +122,17 @@ footer{text-align:center;padding:4rem 1.5rem 3rem;border-top:1px solid #222}
   <p>Hier seht ihr immer kurze Auszüge aus der neuesten Folge. Jeder kleine Schnipsel ist ein Gedankenanstoss. Weiter unten findet ihr die ganzen Folgen.</p>
   <div class="ausz">
     <div class="buehne">
-      <video id="clipv" src="auszug_11a.mp4?v=5" poster="auszug_11a.jpg" muted loop playsinline controls preload="metadata"></video>
+      <video id="clipv" src="auszug_12_lara1.mp4" poster="auszug_12_lara1.jpg" muted loop playsinline controls preload="metadata"></video>
       <button class="ton" id="clipton" type="button">Ton an</button>
     </div>
-    <p class="jetzt"><span id="clipt">Über die Schliessung von Jelmoli</span> · <span id="clipw" style="color:#777">Wolfgang M. Schmitt</span><br><span id="clipf" style="color:#777;font-size:.9rem">aus Folge 11, Alpha, Boomer, XYZ: Das Warenhaus im Film</span></p>
-    <button class="ganz" id="clipganz" type="button">Ganze Folge hören</button>
+    <p class="jetzt"><span id="clipt">Teil 1 von 4: Verirrt in Jerusalem</span> · <span id="clipw" style="color:#777">Lara Körte liest Friedrich Dürrenmatt</span><br><span id="clipf" style="color:#777;font-size:.9rem">aus Folge 12, Winterstarre, Nachklang: Der Israel-Essay im eiskalten Max-Frisch-Bad</span></p>
+    <button class="ganz" id="clipganz" type="button">Ganze Folge ansehen und hören ↓</button>
     <div class="clips">
-      <button class="clip aktiv" type="button" data-src="auszug_11a.mp4?v=5" data-nr="11" data-f="aus Folge 11, Alpha, Boomer, XYZ: Das Warenhaus im Film" data-poster="auszug_11a.jpg" data-t="Über die Schliessung von Jelmoli" data-w="Wolfgang M. Schmitt"><img src="auszug_11a.jpg" alt="" loading="lazy"><span class="ct">Über die Schliessung von Jelmoli</span><span class="cw">Wolfgang M. Schmitt</span></button>
+      <button class="clip aktiv" type="button" data-src="auszug_12_lara1.mp4" data-nr="12" data-f="aus Folge 12, Winterstarre, Nachklang: Der Israel-Essay im eiskalten Max-Frisch-Bad" data-poster="auszug_12_lara1.jpg" data-t="Teil 1 von 4: Verirrt in Jerusalem" data-w="Lara Körte liest Friedrich Dürrenmatt"><img src="auszug_12_lara1.jpg" alt="" loading="lazy"><span class="ct">Teil 1 von 4: Verirrt in Jerusalem</span><span class="cw">Lara Körte</span></button>
+      <button class="clip" type="button" data-src="auszug_12_lara2.mp4" data-nr="12" data-f="aus Folge 12, Winterstarre, Nachklang: Der Israel-Essay im eiskalten Max-Frisch-Bad" data-poster="auszug_12_lara2.jpg" data-t="Teil 2 von 4: Eine Mauer ohne Tor" data-w="Lara Körte liest Friedrich Dürrenmatt"><img src="auszug_12_lara2.jpg" alt="" loading="lazy"><span class="ct">Teil 2 von 4: Eine Mauer ohne Tor</span><span class="cw">Lara Körte</span></button>
+      <button class="clip" type="button" data-src="auszug_12_lara3.mp4" data-nr="12" data-f="aus Folge 12, Winterstarre, Nachklang: Der Israel-Essay im eiskalten Max-Frisch-Bad" data-poster="auszug_12_lara3.jpg" data-t="Teil 3 von 4: Der Gott der Wüste" data-w="Lara Körte liest Friedrich Dürrenmatt"><img src="auszug_12_lara3.jpg" alt="" loading="lazy"><span class="ct">Teil 3 von 4: Der Gott der Wüste</span><span class="cw">Lara Körte</span></button>
+      <button class="clip" type="button" data-src="auszug_12_lara4.mp4" data-nr="12" data-f="aus Folge 12, Winterstarre, Nachklang: Der Israel-Essay im eiskalten Max-Frisch-Bad" data-poster="auszug_12_lara4.jpg" data-t="Teil 4 von 4: Abschied von Jerusalem" data-w="Lara Körte liest Friedrich Dürrenmatt"><img src="auszug_12_lara4.jpg" alt="" loading="lazy"><span class="ct">Teil 4 von 4: Abschied von Jerusalem</span><span class="cw">Lara Körte</span></button>
+      <button class="clip" type="button" data-src="auszug_11a.mp4?v=5" data-nr="11" data-f="aus Folge 11, Alpha, Boomer, XYZ: Das Warenhaus im Film" data-poster="auszug_11a.jpg" data-t="Über die Schliessung von Jelmoli" data-w="Wolfgang M. Schmitt"><img src="auszug_11a.jpg" alt="" loading="lazy"><span class="ct">Über die Schliessung von Jelmoli</span><span class="cw">Wolfgang M. Schmitt</span></button>
       <button class="clip" type="button" data-src="auszug_06.mp4" data-nr="10" data-f="aus Folge 10, Winterstarre 1" data-poster="auszug_06.jpg" data-t="Brecht wird frei" data-w="Sama Schwarz"><img src="auszug_06.jpg" alt="" loading="lazy"><span class="ct">Brecht wird frei</span><span class="cw">Sama Schwarz</span></button>
       <button class="clip" type="button" data-src="auszug_01.mp4" data-nr="10" data-f="aus Folge 10, Winterstarre 1" data-poster="auszug_01.jpg" data-t="Lust am Zuschauen" data-w="Regula Stämpfli"><img src="auszug_01.jpg" alt="" loading="lazy"><span class="ct">Lust am Zuschauen</span><span class="cw">Regula Stämpfli</span></button>
       <button class="clip" type="button" data-src="auszug_02.mp4" data-nr="10" data-f="aus Folge 10, Winterstarre 1" data-poster="auszug_02.jpg" data-t="Service public" data-w="Regula Stämpfli"><img src="auszug_02.jpg" alt="" loading="lazy"><span class="ct">Service public</span><span class="cw">Regula Stämpfli</span></button>
@@ -137,6 +143,8 @@ footer{text-align:center;padding:4rem 1.5rem 3rem;border-top:1px solid #222}
     </div>
   </div>
 </section>
+
+<p class="zufolgen"><a href="#folgen">↓ Die ganzen Folgen findet ihr weiter unten</a></p>
 
 <section id="archiv">
   <h2>Aus dem audiovisuellen Archiv</h2>
@@ -173,7 +181,7 @@ footer{text-align:center;padding:4rem 1.5rem 3rem;border-top:1px solid #222}
   <h2>Folgen</h2>
   <div class="player">
     <div class="vid" id="spieler" data-yt="edb_DNrytJQ">
-      <button class="fassade" type="button" aria-label="Folge abspielen"><img src="folge12_standbild.jpg" alt=""><span class="gross">▶</span></button>
+      <button class="fassade" type="button" aria-label="Folge abspielen"><img src="folge12_titelbild.jpg" alt=""><span class="gross">▶</span></button>
     </div>
     <p class="jetzt"><span class="nr" id="jnr">12</span> <span id="jt">Winterstarre, Nachklang: Der Israel-Essay im eiskalten Max-Frisch-Bad</span></p>
   </div>
